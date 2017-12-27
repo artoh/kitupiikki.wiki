@@ -30,3 +30,6 @@ IBAN | QString | laskulle tulostettava IBAN
 Puhelin | QString | laskulle tulostettava puhelinnumero
 EmailNimi | QString | sähköpostien lähettäjänimi
 EmailOsoite | QString | sähköpostien lähettäjäosoite
+Luotu | QDate | kirjanpidon luontipäivä
+LuotuVersiolla | QString | ohjelmaversio, jolla luotu
+KpVersio | int | tietokannan versio (ei voi avata uudemmalla, vanhempi muunnetaan!)
