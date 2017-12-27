@@ -1,0 +1,7 @@
+avain  |  tyyppi |  merkitys
+-------|---------|---------
+NaytaPaivitykset | bool |  Haetaanko ja näytetäänkö päivitystiedotteet?
+SmtpServer | QString | Lähtevän sähköpostin palvelin
+SmtpPort | int | Smtp-portti
+SmtpUser | QString | Stmp käyttäjätunnus
+SmtpPassword | QString | Smtp salasana
