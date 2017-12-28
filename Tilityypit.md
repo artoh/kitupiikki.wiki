@@ -1,0 +1,18 @@
+Koodi   |  Tilityyppi
+--------|------------
+**A** | **Vastaavaa**
+APM | Poistokelpoinen omaisuus, menojäännöspoisto
+APT | Poistokelpoinen omaisuus, tasapoisto
+AS | Saatavaa
+AL | Arvonlisäverosaatava (yksi tili)
+AR | Rahavarat
+**B** | **Vastattavaa**
+BE | Edellisen tilikausien voitto/tappio (yksi tili)
+T  | Tämän tilikauden tulos (yksi tili)
+BS | Velat
+BL | Arvonlisäverovelka (yksi tili)
+BV | Verovelka (OmaVero-ilmoitetut) (yksi tili)
+**C** | **Tulot**
+CL | Liikevaihtotulo (liikevaihtoon laskettava myynti)
+**D** | **Menot**
+DP | Poistot
