@@ -33,3 +33,4 @@ EmailOsoite | QString | sähköpostien lähettäjäosoite
 Luotu | QDate | kirjanpidon luontipäivä
 LuotuVersiolla | QString | ohjelmaversio, jolla luotu
 KpVersio | int | tietokannan versio (ei voi avata uudemmalla, vanhempi muunnetaan!)
+ArkistoRaportit | QStringList | Arkistoon liitettävät raportit (arkistoidaan erittelyinä)
