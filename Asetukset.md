@@ -34,3 +34,8 @@ Luotu | QDate | kirjanpidon luontipäivä
 LuotuVersiolla | QString | ohjelmaversio, jolla luotu
 KpVersio | int | tietokannan versio (ei voi avata uudemmalla, vanhempi muunnetaan!)
 ArkistoRaportit | QStringList | Arkistoon liitettävät raportit (arkistoidaan erittelyinä)
+TilikarttaNimi | str | Tilikartan nimi
+TilikarttaTekija | str | Tilikartan tekijä
+TilikarttaPvm | QDate | Tilikartan päiväys (versio)
+TilikarttaOhje | str | Tilikarttaan liittyvä ohje
+TilikarttaLuontiVersio | str | Tilikartan vienyt Kitupiikin versio
