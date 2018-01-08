@@ -8,6 +8,7 @@ AlvKausi  | int | Kausi kuukautta
 AlvVelvollinen | bool | Onko organisaatio hakeutunut alv-velvolliseksi
 ArkistoRaportit | QStringList | Arkistoon liitettävät raportit (arkistoidaan erittelyinä)
 EkaTositeKirjattu | bool | Käyttäjä on kirjannut tositteen, jonka jälkeen alkuvinkkiä ei enää näytetä
+Elinkeinonharjoittaja | bool | Yksityinen elinkeinonharjoittaja
 EmailNimi | QString | sähköpostien lähettäjänimi
 EmailOsoite | QString | sähköpostien lähettäjäosoite
 Harjoitus	| bool		| Onko kirjanpito harjoitustilassa
