@@ -32,6 +32,7 @@ Puhelin | QString | laskulle tulostettava puhelinnumero
 Raportti/(raportin nimi) | QString | Raportin kaava
 TilikarttaLuontiVersio | str | Tilikartan vienyt Kitupiikin versio
 TilikarttaNimi | str | Tilikartan nimi
+TilikarttaKuvaus | str | Tilikartan kuvaus
 TilikarttaOhje | str | Tilikarttaan liittyvä ohje
 TilikarttaPvm | QDate | Tilikartan päiväys (versio)
 TilikarttaTekija | str | Tilikartan tekijä
