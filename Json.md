@@ -58,3 +58,14 @@ Tasaerapoisto | int | Poistoaika kuukautta
 Maara | int | Kappalemäärä (laskulla)
 Yksikko | str | Yksikkö (laskulla)
 Tuote | int | Tuotekoodi (laskulla)
+
+Tilikausi
+------
+Avain   | Tyyppi  |  Selitys
+--------|---------|-----------------
+Henkilosto | int  | Tilikauden keskimääräinen henkilöstöluku
+Arkistoitu | QDate | Milloin arkisto päivitetty
+Vahvistettu | QDate | Milloin tilinpäätös vahvistettu
+TilinpaatosTeksti | str  | Tilinpäätöksen liitetietojen teksti
+
+
