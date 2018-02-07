@@ -16,6 +16,7 @@ Menojaannospoisto | int | Tilin menojäännöspoisto %
 Poistotili | int | Poistokirjausten tilinumero
 Taseerittely | int | Miten tase-erittely laaditaan: **0** ei erittelyä, **1** saldot, **2** muutokset, **3** seurataan eriä
 Asti | int | Otsikolla: mihin asti tämä otsikko ulottuu
+IBAN | str | Pankkitilin IBAN
 
 Tositelaji
 -----
