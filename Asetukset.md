@@ -12,7 +12,7 @@ Elinkeinonharjoittaja | bool | Yksityinen elinkeinonharjoittaja
 EmailNimi | QString | sähköpostien lähettäjänimi
 EmailOsoite | QString | sähköpostien lähettäjäosoite
 Harjoitus	| bool		| Onko kirjanpito harjoitustilassa
-IBAN | QString | laskulle tulostettava IBAN
+IBAN | QString | laskulle tulostettava IBAN **vanhentunut 0.6** -> LaskuTili
 Kotipaikka | QString | Organisaation kotipaikka
 KpVersio | int | tietokannan versio (ei voi avata uudemmalla, vanhempi muunnetaan!)
 LaskuHuomautusaika | QString | tulostettava huomautusaika
@@ -22,6 +22,7 @@ LaskuMaksuaika | int | Oletusmaksuaika vrk
 LaskuNaytaTuotteet | bool | näytetäänkö tuotteet
 LaskuSaatavatili | int | Tilinumero, jolle laskun saatava kirjataan
 LaskuSeuraavaId | int | seuraavan laskun laskunro
+LaskuTili | int | Laskulle tulostuvan tilin numero (viittaa tiliin!)
 LaskuTositelaji | int | Tositelaji, jolle laskut kirjataan
 LaskuViivastyskorko | QString | tulostettava viivästyskorkoteksti
 Luotu | QDate | kirjanpidon luontipäivä
