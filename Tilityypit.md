@@ -5,7 +5,8 @@ APM | Poistokelpoinen omaisuus, menojäännöspoisto
 APT | Poistokelpoinen omaisuus, tasapoisto
 AS | Saatavaa
 AL | Arvonlisäverosaatava (yksi tili)
-AR | Rahavarat
+ARK | Käteisvarat
+ARP | Pankkitili
 **B** | **Vastattavaa**
 BE | Edellisen tilikausien voitto/tappio (yksi tili)
 T  | Tämän tilikauden tulos (yksi tili)
