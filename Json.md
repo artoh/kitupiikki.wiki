@@ -59,6 +59,7 @@ Tasaerapoisto | int | Poistoaika kuukautta
 Maara | int | Kappalemäärä (laskulla)
 Yksikko | str | Yksikkö (laskulla)
 Tuote | int | Tuotekoodi (laskulla)
+SaajanNimi | str | Saajan nimi (ostolaskusta)
 
 Tilikausi
 ------
