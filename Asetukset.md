@@ -43,5 +43,9 @@ TilinavausPvm | QDate 	| Päivämäärä, jolle tilinavaus kirjataan
 TilinpaatosPohja | QStringList | Tilinpäätöksen pohja
 TilinpaatosValinnat | QStringList | Viimeisimmät tilinpäätösvalinnat
 TilitPaatetty 	| QDate	| Viimeisen päätetyn tilikauden viimeinen päivämäärä. Vain tämän päivän jälkeisille päiville voi tehdä kirjauksia.
+TuontiOstolaskuTili | int | Ostovelkatili ostolaskujen pdf-tuonnissa
+TuontiOstolaskuTositelaji | int | Tositelaji tuotaville pdf-ostolaskuille
+TuontiOstolaskuPeruste | int | Kirjausperuste tuotavilla pdf-ostolaskuilla
+TuontiTiliote | bool | Tuodaanko pdf-tiliotteita
 VakioTilikartta | QString | Ohjelman sisäisen .kpk-tiedoston nimi, jonka mukainen tilikartta
 Ytunnus	| QString		| Organisaation y-tunnus
