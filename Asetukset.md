@@ -25,11 +25,18 @@ LaskuSeuraavaId | int | seuraavan laskun laskunro
 LaskuTili | int | Laskulle tulostuvan tilin numero (viittaa tiliin!)
 LaskuTositelaji | int | Tositelaji, jolle laskut kirjataan
 LaskuViivastyskorko | QString | tulostettava viivästyskorkoteksti
+LuontiSkripti | QStringList | skripti aina luotaessa 
 Luotu | QDate | kirjanpidon luontipäivä
 LuotuVersiolla | QString | ohjelmaversio, jolla luotu
+Muoto | QString | Valittu muoto
+MuotoTeksti | QString | Muodonvalinnan teksti
+MuotoOn/(muoto) | QStringList | Skripti muotoa valittaessa
+MuotoPois/(muoto) | QStringList | Skripti kun valinta poistetaan
+MuotoPaivitys/(muoto) | QStringList | Skripti päivitettäessä
 NaytaEdistyneet | bool | Näytetäänkö muokkaimet
 Nimi	| QString		| Organisaation nimi
 Osoite | QString | Tulostettava osoite
+PaivitysSkripti | QString | Skripti aina päivitettäessä
 Puhelin | QString | laskulle tulostettava puhelinnumero
 Raportti/(raportin nimi) | QString | Raportin kaava
 TilikarttaLuontiVersio | str | Tilikartan vienyt Kitupiikin versio
