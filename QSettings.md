@@ -1,5 +1,6 @@
 avain  |  tyyppi |  merkitys
 -------|---------|---------
+Keksi | QString | Tilastoinnin yksilöintitieto
 NaytaPaivitykset | bool |  Haetaanko ja näytetäänkö päivitystiedotteet?
 SmtpServer | QString | Lähtevän sähköpostin palvelin
 SmtpPort | int | Smtp-portti
