@@ -32,7 +32,6 @@ Muoto | QString | Valittu muoto
 MuotoTeksti | QString | Muodonvalinnan teksti
 MuotoOn/(muoto) | QStringList | Skripti muotoa valittaessa
 MuotoPois/(muoto) | QStringList | Skripti kun valinta poistetaan
-MuotoPaivitys/(muoto) | QStringList | Skripti päivitettäessä
 NaytaEdistyneet | bool | Näytetäänkö muokkaimet
 Nimi	| QString		| Organisaation nimi
 Osoite | QString | Tulostettava osoite
