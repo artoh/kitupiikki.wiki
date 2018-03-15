@@ -28,6 +28,8 @@ LaskuViivastyskorko | QString | tulostettava viivästyskorkoteksti
 LuontiSkripti | QStringList | skripti aina luotaessa 
 Luotu | QDate | kirjanpidon luontipäivä
 LuotuVersiolla | QString | ohjelmaversio, jolla luotu
+MaksuAlvAlkaa | pvm | Päivämäärä, josta maksuperusteinen alv aloitetaan
+MaksuAlvLoppuu | pvm | Viimeinen päivämäärä, jolla maksuperusteinen alv
 Muoto | QString | Valittu muoto
 MuotoTeksti | QString | Muodonvalinnan teksti
 MuotoOn/(muoto) | QStringList | Skripti muotoa valittaessa
