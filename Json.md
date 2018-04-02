@@ -11,6 +11,7 @@ AlvLaji	| int		| Oletus viennin verokohtelulle
 AlvProsentti| int	| Oletus viennin veroprosentille
 Taydentava | str | Tilin täydentävä nimike
 Kirjausohje | str | Tilin kirjausohje
+Kohdennukset | bool | Tasetilillä kohdennukset käytettävissä
 Tasaerapoisto | int | Oletus tasaeräpoiston aika kuukautta
 Menojaannospoisto | int | Tilin menojäännöspoisto %
 Poistotili | int | Poistokirjausten tilinumero
