@@ -39,6 +39,7 @@ Lasku | int | Tosite on lasku, laskun nro
 
 Lasku
 -----
+Vientien json-kentässä
 
 Avain   | Tyyppi  |  Selitys
 --------|---------|-----------------
@@ -67,7 +68,7 @@ Tilikausi
 Avain   | Tyyppi  |  Selitys
 --------|---------|-----------------
 Henkilosto | int  | Tilikauden keskimääräinen henkilöstöluku
-Arkistoitu | QDate | Milloin arkisto päivitetty
+Arkisto | QDate | Milloin arkisto päivitetty
 Vahvistettu | QDate | Milloin tilinpäätös vahvistettu
 TilinpaatosTeksti | str  | Tilinpäätöksen liitetietojen teksti
 
