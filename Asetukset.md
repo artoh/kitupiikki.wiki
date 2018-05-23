@@ -39,6 +39,7 @@ MuotoPois/(muoto) | QStringList | Skripti kun valinta poistetaan
 NaytaEdistyneet | bool | Näytetäänkö muokkaimet
 Nimi	| QString		| Organisaation nimi
 Osoite | QString | Tulostettava osoite
+PalkkaFiTuonti | QStringList | Palkka.fi kirjanpitotilien muunto [palkka.fi kitupiikki]
 PaivitysSkripti | QString | Skripti aina päivitettäessä
 Puhelin | QString | laskulle tulostettava puhelinnumero
 Raportti/(raportin nimi) | QString | Raportin kaava
