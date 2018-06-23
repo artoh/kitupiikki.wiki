@@ -24,6 +24,8 @@ LaskuSaatavatili | int | Tilinumero, jolle laskun saatava kirjataan
 LaskuSeuraavaId | int | seuraavan laskun laskunro
 LaskuEiViivakoodi | bool | Ei tulosta viivakoodia
 LaskuEiQR | bool | Ei tulosta QR-koodia
+LaskuIkkuna | bool | Osoitteen kohdistus ikkunaan
+LaskuIkkunaX, LaskuIkkunaY, LaskuIkkunaLeveys, LaskuIkkunaKorkeus | int | Ikkunan mitat
 LaskuTili | int | Laskulle tulostuvan tilin numero (viittaa tiliin!)
 LaskuTositelaji | int | Tositelaji, jolle laskut kirjataan
 LaskuViivastyskorko | QString | tulostettava viivästyskorkoteksti
