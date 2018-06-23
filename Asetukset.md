@@ -29,6 +29,7 @@ LaskuIkkunaX, LaskuIkkunaY, LaskuIkkunaLeveys, LaskuIkkunaKorkeus | int | Ikkuna
 LaskuTili | int | Laskulle tulostuvan tilin numero (viittaa tiliin!)
 LaskuTositelaji | int | Tositelaji, jolle laskut kirjataan
 LaskuViivastyskorko | QString | tulostettava viivästyskorkoteksti
+LogossaNimi | bool | Onko logossa nimi (jota ei toisteta)
 LuontiSkripti | QStringList | skripti aina luotaessa 
 Luotu | QDate | kirjanpidon luontipäivä
 LuotuVersiolla | QString | ohjelmaversio, jolla luotu
