@@ -13,6 +13,7 @@ EmailNimi | QString | sähköpostien lähettäjänimi
 EmailOsoite | QString | sähköpostien lähettäjäosoite
 Harjoitus	| bool		| Onko kirjanpito harjoitustilassa
 IBAN | QString | laskulle tulostettava IBAN **vanhentunut 0.6** -> LaskuTili
+Kirjattavien kansio | QString | ns. Inbox-kansion polku
 Kotipaikka | QString | Organisaation kotipaikka
 KpVersio | int | tietokannan versio (ei voi avata uudemmalla, vanhempi muunnetaan!)
 LaskuHuomautusaika | QString | tulostettava huomautusaika
