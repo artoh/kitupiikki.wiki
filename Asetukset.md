@@ -53,6 +53,7 @@ TilikarttaKuvaus | str | Tilikartan kuvaus
 TilikarttaOhje | str | Tilikarttaan liittyvä ohje
 TilikarttaPvm | QDate | Tilikartan päiväys (versio)
 TilikarttaTekija | str | Tilikartan tekijä
+TiliMuunto | QStringList | Csv-tilitapahtumien tuonnin muuntotaulukko
 Tilinavaus	| int			| Onko tilit jo avattu? <br>0: Tilejä ei avata <br>1: Tilit on avattu <br>2: Tilejä ei ole vielä avattu
 TilinavausPvm | QDate 	| Päivämäärä, jolle tilinavaus kirjataan
 TilinpaatosPohja | QStringList | Tilinpäätöksen pohja
