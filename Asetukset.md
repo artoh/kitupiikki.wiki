@@ -11,6 +11,7 @@ EkaTositeKirjattu | bool | Käyttäjä on kirjannut tositteen, jonka jälkeen al
 Elinkeinonharjoittaja | bool | Yksityinen elinkeinonharjoittaja
 EmailNimi | QString | sähköpostien lähettäjänimi
 EmailOsoite | QString | sähköpostien lähettäjäosoite
+Demo | bool | Ei tulostetan HARJOITUS-tekstejä
 Harjoitus	| bool		| Onko kirjanpito harjoitustilassa
 IBAN | QString | laskulle tulostettava IBAN **vanhentunut 0.6** -> LaskuTili
 Kirjattavien kansio | QString | ns. Inbox-kansion polku
