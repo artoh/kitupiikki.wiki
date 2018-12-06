@@ -25,10 +25,12 @@ LaskuMaksuaika | int | Oletusmaksuaika vrk
 LaskuNaytaTuotteet | bool | näytetäänkö tuotteet
 LaskuSaatavatili | int | Tilinumero, jolle laskun saatava kirjataan
 LaskuSeuraavaId | int | seuraavan laskun laskunro
+LaskuEiTilisiirto  | bool | Ei tulosta tilisiirtolomaketta
 LaskuEiViivakoodi | bool | Ei tulosta viivakoodia
 LaskuEiQR | bool | Ei tulosta QR-koodia
 LaskuIkkuna | bool | Osoitteen kohdistus ikkunaan
 LaskuIkkunaX, LaskuIkkunaY, LaskuIkkunaLeveys, LaskuIkkunaKorkeus | int | Ikkunan mitat
+LaskuRF | bool | Laskun viitenumero tulostetaan RF-muodossa
 LaskuTili | int | Laskulle tulostuvan tilin numero (viittaa tiliin!)
 LaskuTositelaji | int | Tositelaji, jolle laskut kirjataan
 LaskuViivastyskorko | QString | tulostettava viivästyskorkoteksti
