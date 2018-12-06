@@ -3,6 +3,7 @@ Asetukset
 
 Avain	|  Tyyppi		|  Selitys
 -------------|------------------|----------------------
+AlvHuojennukset | int | Kredit-tili alv:n alarajahuojennuksen kirjaamisessa (tilin numero)
 AlvIlmoitus | QDate |   Viimeisin alv-ilmoituksen pvm
 AlvKausi  | int | Kausi kuukautta
 AlvVelvollinen | bool | Onko organisaatio hakeutunut alv-velvolliseksi
